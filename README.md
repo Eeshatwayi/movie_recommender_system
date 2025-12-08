@@ -6,6 +6,7 @@ A hybrid content-based Movie Recommendation System that uses BERT embeddings, te
 The project also includes a clean Streamlit UI (app.py) for easy interaction.
 
  Features
+ 
 🔹 1. Movie-Based Recommendation
 
 Preprocessing of movie overview text
@@ -95,7 +96,7 @@ Scikit-learn
 
 Streamlit
 
-🙌 Author
+ Author
 
 Eeshatwayi Annabathuni
 Movie Recommendation System (Hybrid – BERT + TF-IDF)
